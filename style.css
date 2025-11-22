@@ -1,0 +1,298 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Importação de uma fonte moderna (Montserrat do Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+/* ESTILO PADRÃO (SE APLICARÁ AO INDEX.HTML) */
+body {
+    /* NOVA FONTE */
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #444; /* Texto um pouco mais escuro para melhor legibilidade */
+    background-color: #f8f8f8; /* Fundo branco suave para profundidade */
+}
+
+/* ESTILO EXCLUSIVO PARA AS PÁGINAS DE REDAÇÃO (redacao X.html) */
+body.redacao-page-body {
+    background-color: #FFB6C1; /* COR EXCLUSIVA: #FF007F */
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Estilo do Cabeçalho (Header) */
+header {
+    background: #FFB6C1; /* O rosa forte para o header */
+    color: #fff;
+    padding: 15px 0; /* Padding maior */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Sombra para destacar */
+}
+
+header h1 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #FF69B4; /* Um toque de rosa claro no hover */
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 30px; /* Mais espaço entre os links */
+}
+
+/* Seção Hero (Sobre Mim) - Novo Visual */
+.hero {
+    background-color: #fff; /* Fundo branco para a seção */
+    padding: 80px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Sombra suave */
+    border-bottom: 5px solid #FF69B4; /* Destaque com o rosa claro */
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    color: #FF007F; /* Título principal em rosa forte */
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Estilo do Botão */
+.btn {
+    display: inline-block;
+    background: #FF69B4; /* O rosa claro para o botão */
+    color: #fff;
+    padding: 12px 25px; /* Botão um pouco maior */
+    text-decoration: none;
+    border-radius: 50px; /* Borda arredondada (pill shape) */
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border: none;
+}
+
+.btn:hover {
+    background: #FF007F; /* Rosa forte no hover */
+    transform: translateY(-2px); /* Efeito sutil de elevação */
+}
+
+/* ----------------------------------------------- */
+/* ESTILOS DOS CARDS NO INDEX.HTML (LISTA) */
+/* ----------------------------------------------- */
+
+/* Seção de Projetos (Grid) - Centralização e Espaçamento */
+#projetos {
+    padding: 80px 0; /* Mais padding para a seção */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+#projetos h2 {
+    font-size: 2em;
+    color: #FF007F;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #FF69B4;
+    padding-bottom: 10px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px; /* Espaçamento entre cards */
+    margin-top: 30px;
+
+    width: 100%; 
+    max-width: 1200px; 
+    
+    /* Centralização do grid */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.project-card {
+    /* Novo estilo de card: Fundo branco e borda sutil rosa */
+    background: #fff; 
+    border: 1px solid #eee; /* Borda suave */
+    padding: 30px; /* Mais padding interno */
+    border-radius: 10px; /* Borda mais arredondada */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Sombra mais destacada */
+    text-align: left;
+    margin: 0; 
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px); /* Elevação no hover */
+    box-shadow: 0 10px 25px rgba(255, 0, 127, 0.15); /* Sombra com toque rosa */
+}
+
+.project-card h3 {
+    color: #FF007F; /* Título do card em rosa forte */
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    border-bottom: 2px dotted #FF69B4; /* Linha pontilhada sutil */
+    padding-bottom: 10px;
+}
+
+/* ----------------------------------------------- */
+/* ESTILOS DO CARD NAS PÁGINAS DE REDAÇÃO (DETALHE) */
+/* ----------------------------------------------- */
+
+/* Estiliza a área principal de conteúdo e centraliza */
+.project-detail {
+    flex-grow: 1; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    padding: 40px 20px; 
+}
+
+/* Card da página de detalhe (o grande quadrado) */
+.redacao-detail-card {
+    background: #fff; 
+    padding: 50px; 
+    border-radius: 12px; /* Mais arredondado */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); 
+    text-align: justify; /* Justifica o texto */
+    border: 5px solid #FF69B4; /* Borda de destaque */
+    
+    width: 95%;
+    max-width: 900px;
+    margin: 0;
+}
+
+/* Detalhe do Projeto */
+.project-detail figure img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.project-links a.secondary {
+    background: #6c757d;
+    margin-left: 10px;
+}
+.project-links a.secondary:hover {
+    background: #5a6268;
+}
+
+/* Estilo para o botão de voltar */
+.btn-back {
+    display: inline-block;
+    background: #FF69B4; 
+    color: #fff !important; 
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 50px; /* Arredondado */
+    transition: background-color 0.3s;
+    font-weight: 600; 
+    margin-top: 5px; 
+}
+
+.btn-back:hover {
+    background: #FF007F; 
+}
+
+/* Estilo do Footer */
+footer {
+    background-color: #FFB6C1;
+    color: #fff;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* Media Queries para Responsividade */
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 0;
+    }
+    .hero h2 {
+        font-size: 2em;
+    }
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav ul {
+        margin-top: 15px;
+    }
+
+    header nav ul li {
+        margin: 0 10px;
+    }
+    
+    .project-card {
+        padding: 20px;
+    }
+
+    .redacao-detail-card {
+        padding: 30px;
+    }
+}
+/* Novo Estilo: Botão Voltar ao Topo */
+#scroll-to-top {
+    /* Posicionamento Fixo */
+    position: fixed;
+    bottom: 30px; /* 30px acima do rodapé */
+    right: 30px; /* 30px da lateral direita */
+    z-index: 1000; /* Garante que ele fique acima de outros elementos */
+    
+    /* Aparência */
+    display: none; /* INICIALMENTE INVISÍVEL: O JavaScript irá mostrar */
+    width: 50px;
+    height: 50px;
+    background-color: #FF69B4; /* Rosa claro */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50%; /* Transforma em círculo */
+    text-align: center;
+    line-height: 50px; /* Centraliza a seta verticalmente */
+    font-size: 1.5em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, opacity 0.3s, transform 0.2s;
+    cursor: pointer;
+}
+
+#scroll-to-top:hover {
+    background-color: #FF007F; /* Rosa forte no hover */
+    transform: scale(1.05); /* Pequeno efeito de zoom */
+}
